@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>自宅トレーニングメニュー</title>
+    <style>
+        body {
+            font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+
+        .exercise-card {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 30px;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .exercise-title {
+            font-size: 1.4em;
+            color: #2980b9;
+            margin-top: 0;
+            margin-bottom: 15px;
+            border-left: 5px solid #3498db;
+            padding-left: 10px;
+        }
+
+        .exercise-content {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .exercise-image-container {
+            flex: 1 1 300px;
+            text-align: center;
+            position: relative;
+        }
+
+        .exercise-image-container img {
+            max-width: 100%;
+            height: auto;
+            border: 1px solid #eee;
+            border-radius: 4px;
+        }
+
+        .exercise-description {
+            flex: 1 1 300px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 12px;
+        }
+
+        .note {
+            font-size: 0.9em;
+            color: #666;
+            margin-top: 10px;
+            font-style: italic;
+            background-color: #f0f8ff;
+            padding: 10px;
+            border-radius: 4px;
+        }
+
+        .step-label {
+            font-weight: bold;
+            color: #3498db;
+        }
+
+        @media (max-width: 600px) {
+            .exercise-content {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>自宅トレーニングメニュー</h1>
+
+    <div class="exercise-card">
+        <h2 class="exercise-title">1. 対角線の手足を使ったバランス運動</h2>
+        <div class="exercise-content">
+            <div class="exercise-image-container">
+                <img src="ex1.png" alt="対角線の手足を使ったバランス運動">
+            </div>
+            <div class="exercise-description">
+                <ul>
+                    <li><span class="step-label">STEP 1:</span>
+                        四つん這いになり、<strong>右手</strong>と<strong>左足</strong>を同時にまっすぐ伸ばします。</li>
+                    <li><span class="step-label">STEP 2:</span> お腹の下で<strong>右肘</strong>と<strong>左膝</strong>を近づけてタッチします。
+                    </li>
+                    <li><span class="step-label">STEP 3:</span> 再びまっすぐ伸ばします。この「伸ばして→縮める」動作を10回繰り返します。</li>
+                    <li>反対側（左手と右足）も同様に10回行います。</li>
+                </ul>
+                <p class="note">ポイント：背中が反りすぎないよう、お腹に力を入れてバランスを保ちましょう。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="exercise-card">
+        <h2 class="exercise-title">2. ハムストリングスのストレッチ</h2>
+        <div class="exercise-content">
+            <div class="exercise-image-container">
+                <img src="ex2.png" alt="ハムストリングスのストレッチ">
+            </div>
+            <div class="exercise-description">
+                <ul>
+                    <li><span class="step-label">姿勢:</span> ベンチや椅子に浅く座り、片足を前に伸ばしてかかとを床につけます。</li>
+                    <li><span class="step-label">動作:</span> 背筋を伸ばしたまま、股関節から体を折りたたむように前に倒します。</li>
+                    <li><span class="step-label">回数:</span> 太ももの裏側が伸びるのを感じながら、20回リズミカルに体を前に倒します。</li>
+                </ul>
+                <p class="note">ポイント：背中を丸めず、おへそを太ももに近づけるイメージで行います。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="exercise-card">
+        <h2 class="exercise-title">3. 内転筋と体側面のストレッチ（クロスリーチ）</h2>
+        <div class="exercise-content">
+            <div class="exercise-image-container">
+                <img src="ex3.png" alt="内転筋と体側面のストレッチ">
+            </div>
+            <div class="exercise-description">
+                <ul>
+                    <li><span class="step-label">姿勢:</span> ベンチに座って足を大きく広げ、片方の足（例：右足）を横に伸ばします。</li>
+                    <li><span class="step-label">動作:</span> 反対の手（例：左手）で、伸ばした右足のつま先（靴紐）を触りに行くように体をひねりながら倒します。</li>
+                    <li><span class="step-label">回数:</span> 左右それぞれ20回繰り返します。</li>
+                </ul>
+                <p class="note">ポイント：脇腹と内ももが同時に伸びるのを感じながら、大きく手を伸ばしましょう。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="exercise-card">
+        <h2 class="exercise-title">4. もも上げ運動</h2>
+        <div class="exercise-content">
+            <div class="exercise-image-container">
+                <img src="ex4.png" alt="もも上げ運動">
+            </div>
+            <div class="exercise-description">
+                <ul>
+                    <li><span class="step-label">姿勢:</span> 壁や椅子の背もたれなどに手を添えて立ちます。</li>
+                    <li><span class="step-label">動作:</span> 背筋を伸ばしたまま、片方の膝を胸に近づけるように高く持ち上げます。</li>
+                    <li><span class="step-label">回数:</span> 左右交互に、または片足ずつ、合計30回行います。</li>
+                </ul>
+                <p class="note">ポイント：体が丸まらないように注意し、股関節の付け根から足を引き上げます。</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="exercise-card">
+        <h2 class="exercise-title">5. 障害物またぎ・もも上げ運動</h2>
+        <div class="exercise-content">
+            <div class="exercise-image-container">
+                <img src="ex5.png" alt="障害物またぎ・もも上げ運動">
+            </div>
+            <div class="exercise-description">
+                <ul>
+                    <li><span class="step-label">準備:</span> 足元に高さ10cm程度のもの（ペットボトルやクッションなど）を置きます。</li>
+                    <li><span class="step-label">動作:</span> その障害物をまたぐように、膝を高く上げながら足を左右に振って着地します。</li>
+                    <li><span class="step-label">回数:</span> 「右にまたいで着地」→「左に戻って着地」を繰り返し、左右合計30回行います。</li>
+                </ul>
+                <p class="note">ポイント：障害物に足が当たらないよう、しっかりと膝を持ち上げてまたぎ越しましょう。</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+
+</html>
